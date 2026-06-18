@@ -39,6 +39,4 @@ This project is an AI-powered video analytics tool that counts the number of peo
 - [Computer vision](https://en.wikipedia.org/wiki/Computer_vision)
 - [OpenCV](https://en.wikipedia.org/wiki/OpenCV)
 - [Python (programming language)](https://en.wikipedia.org/wiki/Python_(programming_language))
-
-## dev/creator-tubakhxn
-This project was created and maintained by **tubakhxn**.
+
